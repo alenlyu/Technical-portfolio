@@ -1,2 +1,2 @@
 # IT-Technical-Portfolio
-collection of my technical proects
+collection of my technical projects
