@@ -14,11 +14,13 @@ I started by changing the PAM configuration to prevent the root account from log
 Into `/etc/pam.d/xdm`, I added the following authentication rule:
 
 `auth required pam_securetty.so`
+
 ![Alt text](./img/1.jpg)
 
 Since OpenSUSE 15 uses `update-alternatives` to manage display managers, I checked the available options and selected `xdm` as the default display manager.
 
 I then restarted the system and attempted to log in through the graphical login screen using the root account.
+
 ![Alt text](./img/2.jpg)
 
 Confirmed: the graphical root login was denied. I also checked that I could still log in with the regular `geeko` account.
@@ -42,6 +44,7 @@ I then used `getfacl` to inspect the existing permissions and added an extended 
 This granted `geeko` read, write, and execute permissions on the directory without changing its owner or the standard permission settings.
 
 **Testing:** Switched back to `geeko` and successfully accessed the directory. Used `getfacl` to verify the updated permissions.
+
 ![Alt text](./img/3.jpg)
 
 ## Part 3. Configuring default ACLs
@@ -59,6 +62,7 @@ This granted the `geeko` user read and write permissions on new files created in
 I created another file named `with_default_acl` and checked its permissions.
 
 **Testing:** Logged in as `geeko` and attempted to write to both files. The user could modify `with_default_acl`, which inherited the default ACL, but could not modify `without_default_acl`, which was created before the default ACL was configured.
+
 ![Alt text](./img/4.jpg)
 
 ## Part 4. Removing ACL entries and permissions
@@ -76,6 +80,7 @@ I then removed all extended ACL entries from the file:
 `setfacl -b with_default_acl`
 
 **Testing:** Checked the permissions again using `getfacl` and `ls -l`. I also repeated the write-access tests as `geeko` to confirm that the user could no longer modify the files after the ACL permissions were removed.
+
 ![Alt text](./img/5.jpg)
 
 
