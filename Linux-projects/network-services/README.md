@@ -35,7 +35,7 @@ I used YaST to configure the new interface (`eth1`) with:
 
 Adding the new adapter removed the existing default gateway configuration, so I restored the default route in `/etc/sysconfig/network/routes`.
 
-[Alt text](./img/1.jpg)
+![Alt text](./img/1.jpg)
 
 **Verification:**
 - Checked the IP addresses assigned to `eth0` and `eth1`.
