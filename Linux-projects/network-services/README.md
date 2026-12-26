@@ -185,17 +185,6 @@ I authenticated as `geeko`, listed the contents of the share, downloaded `my_fil
 ![Alt text](./img/7.jpg)
 ![Alt text](./img/8.jpg)
 
-## Commands and Configuration Files
 
-| Area | Main commands / files |
-|---|---|
-| Network | `ip address`, `ping`, network routes |
-| DNS | `/etc/named.conf`, DNS zone files, `host`, `dig` |
-| Apache | `apache2ctl`, `systemctl`, `accounting.conf` |
-| Authentication | `htpasswd2`, Apache authentication directives |
-| SSL | `openssl`, `server.key`, `server.crt` |
-| Samba | `smb.conf`, `smbpasswd`, `testparm`, `smbclient` |
 
-## What I Worked With
 
-OpenSUSE Linux, virtual machine networking, static IP configuration, DNS administration, BIND, Apache Virtual Hosts, HTTP Basic Authentication, OpenSSL, HTTPS, Samba, SMB file sharing, Linux permissions, service management and troubleshooting.
