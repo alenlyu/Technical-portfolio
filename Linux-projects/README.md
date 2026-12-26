@@ -1,2 +1,2 @@
 # Collection of my Linux openSUSE Projects.
-(Configuring Network Services)[https://github.com/alenlyu/Technical-portfolio/blob/main/Linux-projects/network_services]
+[Configuring Network Services](https://github.com/alenlyu/Technical-portfolio/blob/main/Linux-projects/network_services)
