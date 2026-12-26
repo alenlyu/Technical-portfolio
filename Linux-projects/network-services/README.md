@@ -24,7 +24,7 @@ The tools that I used to check that the services were configured correctly: dig,
 **Services:** BIND, Apache, Samba  
 **Tools:** YaST, Linux terminal, OpenSSL
 
-## Part 1. Linux VM and Network Configuration
+## Part 1. Network Configuration
 
 I started by adding a second network adapter to my OpenSUSE virtual machine and configuring it as a Host-Only or NAT adapter.
 
@@ -36,12 +36,6 @@ I used YaST to configure the new interface (`eth1`) with:
 Adding the new adapter removed the existing default gateway configuration, so I restored the default route in `/etc/sysconfig/network/routes`.
 
 ![Alt text](./img/1.jpg)
-
-**Verification:**
-- Checked the IP addresses assigned to `eth0` and `eth1`.
-- Tested connectivity to the server's own IP address.
-- Tested hostname resolution.
-- Checked internet connectivity by pinging `www.georgebrown.ca`.
 
 ## Part 2. DNS Server Configuration (BIND)
 
@@ -66,6 +60,8 @@ I then created two zone files in `/var/lib/named/master/`:
 I restarted the `named` service, checked the logs for configuration errors, and enabled the service to start automatically at boot.
 
 I also updated `/etc/resolv.conf` to use `10.0.0.100` as the first DNS nameserver.
+
+![Alt text](./img/0.jpg)
 
 **Verification:**
 - Used `host` to test forward DNS lookups.
@@ -103,6 +99,7 @@ After checking the Apache configuration with `apache2ctl configtest`, I restarte
 
 **Verification:**
 Opened `http://accounting.digitalairlines.com` and checked that the Accounting intranet page was displayed.
+![Alt text](./img/2.jpg)
 
 ## Part 5. Website Authentication
 
@@ -121,6 +118,7 @@ This restricted access to the website to the specified user.
 
 **Verification:**
 Opened the website in the browser, checked that Apache displayed a login prompt, and tested access using the configured credentials.
+![Alt text](./img/3.jpg)
 
 ## Part 6. SSL Certificate and HTTPS Configuration
 
@@ -151,6 +149,10 @@ After checking the configuration using `apache2ctl configtest`, I restarted Apac
 - Confirmed that the browser recognized the connection as HTTPS.
 - Reviewed the self-signed certificate warning.
 - Accessed the protected website through HTTPS and tested authentication again.
+![Alt text](./img/5.jpg)
+![Alt text](./img/6.jpg)
+![Alt text](./img/1.jpg)
+![Alt text](./img/4.jpg)
 
 ## Part 7. Samba File Server Configuration
 
@@ -180,6 +182,9 @@ I used `smbclient` to connect to the shared directory:
 `//localhost/geeko-dir`
 
 I authenticated as `geeko`, listed the contents of the share, downloaded `my_file` using the `get` command, and verified that the file appeared in my local directory.
+
+![Alt text](./img/7.jpg)
+![Alt text](./img/8.jpg)
 
 ## Commands and Configuration Files
 
