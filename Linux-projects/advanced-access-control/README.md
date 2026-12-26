@@ -25,7 +25,7 @@ I then restarted the system and attempted to log in through the graphical login 
 
 Confirmed: the graphical root login was denied. I also checked that I could still log in with the regular `geeko` account.
 
-Now, to test the configuration, I removed the PAM rule and switched the default display manager back to `sddm`. I then checked that root could log in again.
+Now, to test the configuration, I removed the PAM rule and switched the default display manager back to `sddm`. 
 
 ## Part 2. Configuring access permissions with ACLs
 
