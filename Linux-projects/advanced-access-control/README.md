@@ -78,7 +78,7 @@ I then removed all extended ACL entries from the file:
 
 
 
-What I learned:
+## What I learned:
 
 Through this lab, I learned how Linux handles user authentication and how to control access to files and directories at a more specific level.
 
