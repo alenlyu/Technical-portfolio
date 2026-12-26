@@ -5,7 +5,7 @@
 ### Overview
 I set up a server for a simulated company network. I configured three services: DNS, an internal website, and network file sharing. I also assigned the server a static IP address 10.0.0.100.
 
-### What I worked on:
+What I worked on:
 
 DNS (BIND): Set up forward and reverse lookup zones for digitalairlines.com. Added DNS records so the server and Accounting department could be accessed by hostname.
 
