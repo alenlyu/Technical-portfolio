@@ -76,7 +76,7 @@ I configured Apache to start automatically when the system boots and started the
 
 I initially accessed `http://localhost` through the browser to check the installation. Apache responded, but returned a 403 Forbidden page because I had not configured a website directory yet.
 
-This confirmed that the web server was running before I moved on to the Virtual Host configuration.
+![Alt text](./img/err.jpg)
 
 ## Part 4. Apache Virtual Host Configuration
 
