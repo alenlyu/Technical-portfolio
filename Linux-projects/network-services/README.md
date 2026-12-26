@@ -151,7 +151,6 @@ After checking the configuration using `apache2ctl configtest`, I restarted Apac
 - Accessed the protected website through HTTPS and tested authentication again.
 ![Alt text](./img/5.jpg)
 ![Alt text](./img/6.jpg)
-![Alt text](./img/1.jpg)
 ![Alt text](./img/4.jpg)
 
 ## Part 7. Samba File Server Configuration
