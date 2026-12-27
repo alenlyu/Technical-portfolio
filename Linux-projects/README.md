@@ -21,7 +21,7 @@ Collection of my hands-on openSUSE labs. Each project includes step-by-step proc
 
 | Project | What it covers | Key tools |
 |---------|----------------|-----------|
-| [Configuring network services](https://github.com/alenlyu/Technical-portfolio/blob/main/Linux-projects/network-services/README.md) |DNS configuration(forward and reverse lookup zones), Apache server configuration(virtual host, User authentication, SSL), Samba server configuration | DNS, `rcapache2`, `smbclient`|
+| [Configuring network services](https://github.com/alenlyu/Technical-portfolio/blob/main/Linux-projects/network-services/README.md) | Configuring DNS (forward and reverse lookup zones), Apache server (virtual host, User authentication, SSL), Samba server | DNS, `rcapache2`, `smbclient`|
 | [Advanced ACL](https://github.com/alenlyu/Technical-portfolio/blob/main/Linux-projects/advanced-access-control/README.md) |  | `setfacl`, `getfacl` |
 | [Managing backup and recovery](https://github.com/alenlyu/Technical-portfolio/blob/main/Linux-projects/backup/README.md) | Full and incremental backups, disk imaging, automated backups, and GRUB2 configuration | `tar`, `dd`, `rsync`, `cron`, `grub2-mkconfig` |
 | [Monitoring resources utilization](https://github.com/alenlyu/Technical-portfolio/blob/main/Linux-projects/monitoring/README.md) | Measuring CPU, memory, disk, and network load, and reducing resource use | `top`, `vmstat`, `iostat`, `free`, KSysGuard |
