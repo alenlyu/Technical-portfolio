@@ -7,7 +7,7 @@ This project taught how to measure what uses a Linux system's processor, memory,
 
 The goal is to see how a CPU-heavy task changes system load.
 
-1. **Install the build tools** (`make`, `gcc`, `gcc-c++`, `kernel-source`) with YaST or `zypper`.
+1. **Install the build tools** (`make`, `gcc`, `gcc-c++`, `kernel-source`) with YaST (or `zypper`).
 2. **Start monitoring** by running `top` in one terminal to watch the process list and load averages.
 3. **Generate load** by copying the current kernel configuration and compiling the kernel in a second terminal as root.
 4. **Observe** the load averages climb. The three values show averages over 1, 5, and 15 minutes, so the 1-minute value reacts first.
