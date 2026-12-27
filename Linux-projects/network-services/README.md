@@ -3,7 +3,7 @@
 
 
 ### Overview
-I set up a server for a simulated company network. I configured three services: DNS, an internal website, and network file sharing. I also assigned the server a static IP address 10.0.0.100.
+In this project, I set up a server for a simulated company network. I configured three services: DNS, an internal website, and network file sharing. I also assigned the server a static IP address 10.0.0.100.
 
 What I worked on:
 
@@ -18,11 +18,6 @@ SSL: Generated a self-signed certificate using OpenSSL and configured Apache to 
 Samba: Set up a shared directory for the geeko user, configured file permissions, and tested accessing and downloading files through smbclient.
 
 The tools that I used to check that the services were configured correctly: dig, host, apache2ctl configtest, and testparm.
-
-**Environment:** OpenSUSE Linux VM  
-**Network:** Host-Only / NAT, static IP `10.0.0.100/24`  
-**Services:** BIND, Apache, Samba  
-**Tools:** YaST, Linux terminal, OpenSSL
 
 ## Part 1. Network Configuration
 
