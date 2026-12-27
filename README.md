@@ -1,4 +1,4 @@
-# IT Technical Portfolio
+# Technical Portfolio
 
 Hands-on systems administration projects covering **Linux (openSUSE)** and **Windows Server 2016**. Each project includes the goal, the procedures, the tools used, and the verification steps that confirm the result.
 
