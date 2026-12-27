@@ -1,8 +1,7 @@
 # Linux Resource Utilization Lab
 ## KSysGuard | Hardware monitoring
 
-
-This lab teaches how to measure what uses a Linux system's processor, memory, disk, and network, and how to reduce that load. Each part creates a controlled load, observes it with a standard monitoring tool, and then returns the system to its normal state.
+This project taught how to measure what uses a Linux system's processor, memory, disk, and network, and how to reduce that load. Each part creates a controlled load, observes it with a standard monitoring tool, and then returns the system to its normal state.
 
 ## Part I: Processor Utilization
 
@@ -15,7 +14,9 @@ The goal is to see how a CPU-heavy task changes system load.
 5. **Stop the compile** with Ctrl+C once the load is clearly high, then run `make clean` to remove the build files.
 6. **Confirm recovery** by watching the load fall back down.
 
-**Why it matters:** Load average is the first number administrators check when a system feels slow. This lab shows what high load looks like and how quickly it returns to normal after the work stops.
+![Image](./img/1.jpg)
+
+Load average is the first number I would check when a system feels slow. This task shows what high load looks like and how quickly it returns to normal after the work stops.
 
 ## Part II: Memory Utilization
 
@@ -27,7 +28,9 @@ This part shows how memory pressure leads to swapping.
 4. **Observe** swap activity begin after a few minutes as RAM fills. Systems with a lot of RAM may show zeros for longer.
 5. **Stop the compile** before the system becomes unresponsive, then run `make clean`.
 
-**Why it matters:** Swapping is the main cause of sudden slowdowns on servers. Heavy `si` and `so` values mean the system is short on RAM. The lab also includes a warning: if you wait too long, the system can crash and need a reset.
+![Image](./img/2.jpg)
+
+Swapping is the main cause of sudden slowdowns on servers. Heavy `si` and `so` values mean the system is short on RAM. The lab also includes a warning: if you wait too long, the system can crash and need a reset.
 
 ## Part III: Hard Disk Utilization
 
@@ -40,7 +43,9 @@ This part measures disk activity during heavy work.
 5. **Watch two columns:** `iowait` (time the CPU waits for disk operations) and `system` (time spent in kernel work).
 6. **Stop the compile** and confirm both values drop back down.
 
-**Why it matters:** A system can look CPU-bound when the real bottleneck is disk. High `iowait` with low CPU usage points to storage as the limiting factor.
+![Image](./img/3.jpg)
+
+A system can look CPU-bound when the real bottleneck is disk. High `iowait` with low CPU usage points to storage as the limiting factor.
 
 ## Part IV: Network Utilization
 
@@ -52,9 +57,11 @@ This part visualizes network traffic in a graphical monitor.
 4. **Generate traffic** by sending pings from the local machine to the address of the second network card (`10.0.0.100`) using `ping -f`.
 5. **Observe** the receiver and transmitter graphs rise, then fall after stopping the ping with Ctrl+C.
 
-**Why it matters:** Network problems often show up as traffic spikes or dropped packets. Graphical monitoring makes these patterns visible.
+![Image](./img/4.jpg)
 
-**Important:** Flood ping (`-f`) sends a very large number of packets and can look like a denial-of-service attack. The lab uses it only on a local, isolated network and only on a machine you own. Never run it against systems or networks you do not control.
+Network problems often show up as traffic spikes or dropped packets. So having graphical monitoring makes these patterns visible.
+
+**Important to note:** Flood ping (`-f`) sends a very large number of packets and can look like a denial-of-service attack. The lab tested it only on a local, isolated network and only on a machine you own. Never run it against systems or networks you do not control!!
 
 ## Part V: Reducing Resource Utilization
 
@@ -65,11 +72,9 @@ The final part shows how the boot target affects memory use.
 3. **Compare memory** by running `free` again after logging in to the console. The lab expects more free memory because the desktop environment is not running.
 4. **Restore the graphical desktop** by switching back to `graphical.target` (runlevel 5) and rebooting.
 
-**Why it matters:** Choosing what runs on a server is one of the simplest ways to reduce resource use. Servers often run in console mode for this reason. The result depends on how much RAM the machine has.
+![Image](./img/5.jpg)
 
-## Part VI: Hard Drive Tuning with `hdparm`
-
-The document lists this part in its contents, but the uploaded file does not include any steps for it. If you completed it, add the steps and results. If not, leave it out of the walkthrough.
+I've learned that choosing what runs on a server is one of the simplest ways to reduce resource use; servers often run in console mode for this reason. The result depends on how much RAM the machine has.
 
 ## Skills I demonstrated
 
