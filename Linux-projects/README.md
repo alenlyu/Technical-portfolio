@@ -2,7 +2,7 @@
 
 Collection of my hands-on openSUSE labs. Each project includes step-by-step procedures, command-line examples, and verification steps.
 
-![ ](https://img.shields.io/badge/OS-openSUSE-73BA25?logo=opensuse&logoColor=white)
+![openSUSE](https://img.shields.io/badge/OS-openSUSE-73BA25?logo=opensuse&logoColor=white)
 ![Bash](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnubash&logoColor=white)
 
 
