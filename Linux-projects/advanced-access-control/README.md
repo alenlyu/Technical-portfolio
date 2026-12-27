@@ -1,7 +1,7 @@
 # Linux authentication and access control
 ## PAM | ACL | YaST | Linux terminal  
 
-In this project, I worked with Linux authentication and access control in OpenSUSE. It is focused on two areas: restricting root access through the graphical login screen and managing directory and file permissions using ACLs.
+In this project, I worked with Linux authentication and access control in OpenSUSE. **There are 4 parts**. It is focused on two areas: restricting root access through the graphical login screen and managing directory and file permissions using ACLs.
 
 I used two accounts, `root` and `geeko`, to test how different authentication rules and permissions affected access to the system.
 
