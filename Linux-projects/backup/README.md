@@ -1,7 +1,7 @@
 # Linux Backup and Recovery Labs
 ## backups: full, incremental, local, and remote  | GRUB2 | bash scripting | cron scheduling
 
-This project is a series of five hands-on labs on openSUSE. Each lab starts with a real problem, such as losing data, moving files, or fixing a boot menu, and works through a solution from the command line. The labs build on one another, so the sequence below follows the order I worked through them.
+This project is a series of five hands-on labs. Each one starts with a real problem, such as losing data, moving files, or fixing a boot menu, and works through a solution from the command line. The labs build on one another, so the sequence below follows the order I worked through them.
 
 ## Task 1: Protecting a Web Directory with `tar`
 
