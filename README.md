@@ -25,7 +25,7 @@ Linux projects focus on command-line administration, storage, networking, and sy
 
 Windows projects focus on AD services, server roles, group policy, security, and automation.
 
-- **[Project 1]:** [Describe what you built or configured and the result.]
+- 
 
 ➡️ [Browse all Windows projects](./Windows-projects)
 
