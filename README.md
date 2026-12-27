@@ -38,9 +38,9 @@ Windows projects focus on AD services, server roles, group policy, security, and
 | **Storage and backup** | `tar`, `dd`, `rsync`, incremental backups, disk imaging |
 | **Performance monitoring** | `top`, `vmstat`, `iostat`, `free`, `sysstat`, KSysGuard |
 | **Access control** | Linux ACLs (`setfacl`/`getfacl`), [Windows permissions, e.g., NTFS and share permissions] |
-| **Windows administration** | [Active Directory, DNS, DHCP, Group Policy, etc.] |
-| **Scripting and automation** | Bash, cron, [PowerShell] |
-| **Networking** | [SSH, DNS, DHCP, IP addressing, etc.] |
+| **Windows administration** | Active Directory, DNS, DHCP, Group Policy |
+| **Scripting and automation** | Bash, cron, PowerShell |
+| **Networking** | SSH, DNS, DHCP, IPv4/IPv6, VLAN, Etherchannel, Switch security, FHRP, OSPF |
 
 ## Creator
 
