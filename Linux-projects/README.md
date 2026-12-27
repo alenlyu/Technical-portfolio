@@ -5,18 +5,6 @@ Collection of my hands-on openSUSE labs. Each project includes step-by-step proc
 ![ ](https://img.shields.io/badge/OS-openSUSE-73BA25?logo=opensuse&logoColor=white)
 ![Bash](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnubash&logoColor=white)
 
-
-# My Linux openSUSE projects.
-[Configuring network services](https://github.com/alenlyu/Technical-portfolio/blob/main/Linux-projects/network-services/README.md)
-
-[Advanced ACL](https://github.com/alenlyu/Technical-portfolio/blob/main/Linux-projects/advanced-access-control/README.md)
-
-[Managing backup and recovery](https://github.com/alenlyu/Technical-portfolio/blob/main/Linux-projects/backup/README.md)
-
-[Monitoring resources utilization](https://github.com/alenlyu/Technical-portfolio/blob/main/Linux-projects/monitoring/README.md)
-
-
-
 ## Projects
 
 | Project | What it covers | Key tools |
