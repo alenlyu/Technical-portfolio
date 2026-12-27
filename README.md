@@ -2,12 +2,13 @@
 
 Hands-on systems administration projects covering **Linux (openSUSE)** and **Windows Server 2016**. Each project includes the goal, the procedures, the tools used, and the verification steps that confirm the result.
 
-![openSUSE](https://img.shields.io/badge/Linux-openSUSE-73BA25?logo=opensuse&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows-Server%202016-0078D4?logo=windows&logoColor=white)
-![PowerShell](https://img.shields.io/badge/Scripting-PowerShell-5391FE?logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Scripting-Bash-4EAA25?logo=gnubash&logoColor=white)
+<!-- ![PowerShell](https://img.shields.io/badge/Scripting-PowerShell-5391FE?logo=powershell&logoColor=white) -->
+<!-- ![Bash](https://img.shields.io/badge/Scripting-Bash-4EAA25?logo=gnubash&logoColor=white)  -->
+
 
 ## Linux Projects (openSUSE)
+
+![openSUSE](https://img.shields.io/badge/Linux-openSUSE-73BA25?logo=opensuse&logoColor=white)
 
 Linux projects focus on command-line administration, storage, networking, and system performance.
 
@@ -20,11 +21,11 @@ Linux projects focus on command-line administration, storage, networking, and sy
 
 ## Windows Server Projects (Windows Server 2016)
 
-Windows projects focus on [directory services, server roles, group policy, security, and automation — replace with the areas you covered].
+![Windows Server](https://img.shields.io/badge/Windows-Server%202016-0078D4?logo=windows&logoColor=white)
+
+Windows projects focus on AD services, server roles, group policy, security, and automation.
 
 - **[Project 1]:** [Describe what you built or configured and the result.]
-- **[Project 2]:** [Describe what you built or configured and the result.]
-- **Automation:** [Describe any PowerShell scripts you wrote and what they automate.]
 
 ➡️ [Browse all Windows projects](./Windows-projects)
 
