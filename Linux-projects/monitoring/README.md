@@ -1,7 +1,7 @@
 # Linux Resource Utilization Lab
 ## KSysGuard | Hardware monitoring
 
-This project taught how to measure what uses a Linux system's processor, memory, disk, and network, and how to reduce that load. There are 5 parts, each one creates a controlled load, observes it with a standard monitoring tool, and then returns the system to its normal state.
+This project taught how to measure what uses a Linux system's processor, memory, disk, and network, and how to reduce that load. **There are 5 parts**, each one creates a controlled load, observes it with a standard monitoring tool, and then returns the system to its normal state.
 
 ## Part I: Processor Utilization
 
