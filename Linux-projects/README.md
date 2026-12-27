@@ -1,3 +1,11 @@
+# Linux Systems Administration projects
+
+Collection of my hands-on openSUSE labs. Each project includes step-by-step procedures, command-line examples, and verification steps.
+
+![ ](https://img.shields.io/badge/OS-openSUSE-73BA25?logo=opensuse&logoColor=white)
+![Bash](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnubash&logoColor=white)
+
+
 # My Linux openSUSE projects.
 [Configuring network services](https://github.com/alenlyu/Technical-portfolio/blob/main/Linux-projects/network-services/README.md)
 
@@ -8,18 +16,13 @@
 [Monitoring resources utilization](https://github.com/alenlyu/Technical-portfolio/blob/main/Linux-projects/monitoring/README.md)
 
 
-# Linux Systems Administration Projects
 
-Hands-on openSUSE labs covering network services, access control, backup and recovery, and resource monitoring. Each project includes step-by-step procedures, command-line examples, and verification steps.
-
-![ ](https://img.shields.io/badge/OS-openSUSE-73BA25?logo=opensuse&logoColor=white)
-![Bash](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnubash&logoColor=white)
 
 ## Projects
 
 | Project | What it covers | Key tools |
 |---------|----------------|-----------|
-| [Configuring Network Services](./network-services) | [Describe what you configured] | [e.g., SSH, DNS, DHCP] |
+| [Configuring network services](https://github.com/alenlyu/Technical-portfolio/blob/main/Linux-projects/network-services/README.md) | [configure the network services manually on Open SUSE Linux] | [DNS configuration(forward and reverse lookup zones), Apache server configuration(virtual host, User authentication, SSL), Samba server configuration] |
 | [Advanced ACL](./advanced-access-control) | [Describe permissions work] | `setfacl`, `getfacl` |
 | [Backup and Recovery](./backup) | Full and incremental backups, disk imaging, automated backups, and GRUB2 configuration | `tar`, `dd`, `rsync`, `cron`, `grub2-mkconfig` |
 | [Monitoring Resource Utilization](./monitoring) | Measuring CPU, memory, disk, and network load, and reducing resource use | `top`, `vmstat`, `iostat`, `free`, KSysGuard |
