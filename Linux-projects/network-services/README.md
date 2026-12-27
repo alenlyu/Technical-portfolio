@@ -1,8 +1,6 @@
 # Network Services Configuration
 ## OpenSUSE Linux | BIND | Apache | Samba | OpenSSL
 
-
-### Overview
 In this project, I set up a server for a simulated company network. I configured three services: DNS, an internal website, and network file sharing. I also assigned the server a static IP address 10.0.0.100.
 
 What I worked on:
