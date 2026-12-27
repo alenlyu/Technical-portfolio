@@ -1,4 +1,5 @@
-# Walkthrough: Linux Backup and Recovery Labs
+# Linux Backup and Recovery Labs
+## full, incremental, local, and remote backups | GRUB2 | bash scripting | ron scheduling
 
 This project is a series of five hands-on labs on openSUSE. Each lab starts with a real problem, such as losing data, moving files, or fixing a boot menu, and works through a solution from the command line. The labs build on one another, so the sequence below follows the order I worked through them.
 
