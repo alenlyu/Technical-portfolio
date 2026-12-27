@@ -68,7 +68,7 @@ Here the manual backup from Task 3 becomes a scheduled job.
 
 ![Image](./img/7.jpg)
 
-Backups only work if they run consistently. Automation removes the reliance on someone remembering to run them.
+Backups only work if they run consistently, so implementing automation removes the reliance on someone remembering to run them.
 
 ## Task 5: Customizing the GRUB2 Boot Menu
 
