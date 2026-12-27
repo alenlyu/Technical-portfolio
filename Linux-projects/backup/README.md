@@ -10,6 +10,7 @@ The scenario is a web content directory (`/srv/www/htdocs`) that needs to be bac
 1. **Create a compressed archive** of the directory with `tar czf`, saving it to a temporary location.
 2. **Simulate data loss** by deleting the directory, after confirming the archive exists.
 3. **Restore** by copying the archive back and extracting it.
+
 ![Image](./img/1.jpg)
 
 Next, I moved from full backups to incremental ones. A snapshot file records what has already been archived, so each new backup captures only the changes:
