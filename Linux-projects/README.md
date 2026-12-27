@@ -12,7 +12,7 @@
 
 Hands-on openSUSE labs covering network services, access control, backup and recovery, and resource monitoring. Each project includes step-by-step procedures, command-line examples, and verification steps.
 
-![openSUSE](https://img.shields.io/badge/OS-openSUSE-73BA25?logo=opensuse&logoColor=white)
+![ ](https://img.shields.io/badge/OS-openSUSE-73BA25?logo=opensuse&logoColor=white)
 ![Bash](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnubash&logoColor=white)
 
 ## Projects
