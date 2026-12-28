@@ -1,8 +1,9 @@
 # Interactive backup script (Bash)
+## bash | scripting | shell
 
 A Bash script that creates `tar` archives of files and directories through a guided, prompt-based interface. It suggests optional gzip compression and checks every input before it starts the backup.
 
-# How the script works
+### How the script works?
 
 I wrote this script to back up files and folders from the terminal. It asks questions step by step, checks each answer, and only creates the archive once everything looks right.
 
@@ -26,7 +27,7 @@ Running tar. The script builds the archive with the options and paths it collect
 
 Exiting. The last line, exit 0, tells the shell the script finished successfully.
 
-Things to know:
+### Things to know:
 
 All the checks happen before tar runs, so a typo won't leave a half-finished archive behind.
 Error exits return a nonzero status, so a cron job or another script can tell when something went wrong.
