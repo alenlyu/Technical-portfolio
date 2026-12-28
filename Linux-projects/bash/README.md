@@ -1,5 +1,5 @@
 # Interactive backup script (Bash)
-## bash | scripting | shell
+##### bash | scripting | shell
 
 ## Preface, or Why I chose this project
 Staff should not have to memorize tar options to make a backup, and mistakes in manual commands can overwrite data or leave incomplete archives. This project turns the backup process into an interactive tool that asks for each input, checks it before doing anything, and only creates the archive when everything is valid. Optional gzip compression keeps archives smaller for storage, and the script exits with clear error messages so it can also be used in scheduled jobs.
