@@ -33,17 +33,6 @@ Collection of my hands-on openSUSE labs. Each project includes step-by-step proc
 - **Monitoring:** `top`, `vmstat`, `iostat`, `free`, `sysstat`, KSysGuard
 - **Scripting and scheduling:** Bash, cron
 
-## Repository Structure
-
-```
-Linux-projects/
-├── network-services/
-├── advanced-access-control/
-├── backup/
-├── monitoring/
-└── README.md
-```
-
 ## Environment
 
 openSUSE Linux running in a virtual machine.
