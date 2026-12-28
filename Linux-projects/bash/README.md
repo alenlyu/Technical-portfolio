@@ -113,7 +113,7 @@ exit 0
 
 ### Confirmed:
 
-![script](./img/1.jpg)
+![script](./img/script.jpg)
 
 All the checks happen before tar runs, so a typo won't leave a half-finished archive behind.
 Error exits return a nonzero status, so a cron job or another script can tell when something went wrong.
