@@ -1,5 +1,5 @@
 # Linux Backup and Recovery Labs
-## backups: full, incremental, local, and remote  | GRUB2 | bash scripting | cron scheduling
+##### backups: full, incremental, local, and remote  | GRUB2 | bash scripting | cron scheduling
 
 ## Preface, or Why I chose this project
 Losing data costs a company time, money, and trust, and a backup that has never been tested is not a real backup. This project builds a backup routine that protects data at several levels: full backups as a baseline, incremental backups to save storage and time, disk images for full system recovery, and automated jobs so nobody has to remember to run them. The GRUB2 part covers the case where a system fails to boot, so the server can be recovered without rebuilding it from scratch.
