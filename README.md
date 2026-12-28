@@ -17,7 +17,7 @@ Linux projects focus on command-line administration, storage, networking, and sy
 - **Boot configuration:** Added a custom GRUB2 menu entry that boots to a console and tested it safely.
 - **Networking and access control:** Configured DNS, Apache server, Samba server for a fictional enterprise.
 
-➡️ [Browse all Linux projects](./Linux-projects)
+➡️ [Browse all my Linux projects](./Linux-projects)
 
 ## Windows Server Projects (Windows Server 2016)
 
@@ -27,7 +27,7 @@ Windows projects focus on AD services, server roles, group policy, security, and
 
 - 
 
-➡️ [Browse all Windows projects](./Windows-projects)
+➡️ [Browse all my Windows projects](./Windows-projects)
 
 ## Skills
 
