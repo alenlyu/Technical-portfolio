@@ -27,7 +27,7 @@ Running tar. The script builds the archive with the options and paths it collect
 
 Exiting. The last line, exit 0, tells the shell the script finished successfully.
 
-### Things to know:
+### Confirmed:
 
 All the checks happen before tar runs, so a typo won't leave a half-finished archive behind.
 Error exits return a nonzero status, so a cron job or another script can tell when something went wrong.
