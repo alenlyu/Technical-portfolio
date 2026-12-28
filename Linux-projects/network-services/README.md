@@ -1,7 +1,7 @@
 # Network Services Configuration
 ## OpenSUSE Linux | BIND | Apache | Samba | OpenSSL
 
-## Preface
+## Preface, or Why I chose this project
 A small company is moving its internal services onto a single openSUSE server, so employees can reach the company website, shared files, and internal systems by name instead of by IP address. Without DNS, staff have to remember addresses, and new services are hard to manage. This project sets up name resolution with forward and reverse lookup zones, hosts the internal website with Apache using virtual hosts and SSL, restricts access with user authentication, and shares files over Samba so Windows and Linux machines can use the same folders.
 
 ## OVERVIEW
