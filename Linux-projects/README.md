@@ -35,7 +35,7 @@ Collection of my hands-on openSUSE labs. Each project includes step-by-step proc
 
 ## Environment
 
-openSUSE Linux running in a virtual machine.
+openSUSE Linux running in a VMWare Workstation Pro.
 
 ## Creator
 
