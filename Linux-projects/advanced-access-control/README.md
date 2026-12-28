@@ -1,5 +1,5 @@
 # Linux authentication and access control
-## PAM | ACL | YaST | Linux terminal  
+##### PAM | ACL | YaST | Linux terminal  
 
 ## Preface, or Why I chose this project
 On a shared server, the standard owner, group, and other permissions are too blunt. A department may need read access for one team, write access for another, and nothing at all for everyone else. This project uses Access Control Lists to set those rules precisely. It also tightens system security by blocking direct graphical root login through PAM, so administrators must log in as a regular user and escalate privileges deliberately. Default ACLs make sure new files in a shared directory inherit the right permissions automatically.
