@@ -8,6 +8,9 @@ A Bash script that creates `tar` archives of files and directories through a gui
 I wrote this script to back up files and folders from the terminal. It asks questions step by step, checks each answer, and only creates the archive once everything looks right.
 
 "#! = Shebang" line. The first line tells the kernel which interpreter to use. #!/bin/bash, tells the kernel to run the file with Bash.
+```
+#!/bin/bash
+```
 
 Getting the sources. The script asks which files or folders to back up and saves the answer in srcs. If I press Enter without typing anything, it stops and tells me no paths were entered.
 
