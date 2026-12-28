@@ -1,5 +1,5 @@
 # Linux Resource Utilization Lab
-## KSysGuard | Hardware monitoring
+##### KSysGuard | Hardware monitoring
 
 ## Preface, or Why I chose this project
 When a server slows down, users blame the network, the application, or the server itself, and the team wastes time guessing. This project teaches how to measure where the bottleneck actually is: CPU load, memory pressure and swapping, disk wait time, or network traffic. Once the bottleneck is clear, the team can make a targeted fix, such as adjusting the boot target to free memory on a server that does not need a graphical desktop, instead of buying hardware it does not need.
