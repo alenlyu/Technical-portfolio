@@ -1,7 +1,7 @@
 # Interactive backup script (Bash)
 ## bash | scripting | shell
 
-A Bash script that creates `tar` archives of files and directories through a guided, prompt-based interface. It suggests optional gzip compression and checks every input before it starts the backup. Check out the full script [here](./assets/)
+A Bash script that creates `tar` archives of files and directories through a guided, prompt-based interface. It suggests optional gzip compression and checks every input before it starts the backup. Check out the full script [here](./assets/README.sh)
 
 ### How the script works?
 
