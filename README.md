@@ -6,11 +6,11 @@ Hands-on systems administration projects covering **Linux (openSUSE)**, **Window
 <!-- ![Bash](https://img.shields.io/badge/Scripting-Bash-4EAA25?logo=gnubash&logoColor=white)  -->
 
 
-## | Linux Projects (openSUSE) |
+## Linux Projects (openSUSE) 
 
 ![openSUSE](https://img.shields.io/badge/Linux-openSUSE-73BA25?logo=opensuse&logoColor=white)
 
-| Linux projects focus on command-line administration, storage, networking, and system performance.|
+Linux projects focus on command-line administration, storage, networking, and system performance.
 
 - **Backup and recovery:** Restored data from full and incremental archives, imaged a disk, synchronized directories locally and over SSH, and automated backups with cron and Bash.
 - **Performance analysis:** Measured how compile workloads affect CPU load, memory swapping, disk I/O, and network throughput, then tuned the boot target to reduce memory use.
