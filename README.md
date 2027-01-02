@@ -6,7 +6,7 @@ Hands-on systems administration projects covering **Linux (openSUSE)**, **Window
 <!-- ![Bash](https://img.shields.io/badge/Scripting-Bash-4EAA25?logo=gnubash&logoColor=white)  -->
 
 
-## Linux Projects (openSUSE) 
+## Linux Projects (openSUSE) ➡️ [Browse all my Linux projects](./Linux-projects)
 
 ![openSUSE](https://img.shields.io/badge/Linux-openSUSE-73BA25?logo=opensuse&logoColor=white)
 
@@ -17,17 +17,14 @@ Linux projects focus on command-line administration, storage, networking, and sy
 - **Boot configuration:** Added a custom GRUB2 menu entry that boots to a console and tested it safely.
 - **Networking and access control:** Configured DNS, Apache server, Samba server for a fictional enterprise.
 
-➡️ [Browse all my Linux projects](./Linux-projects)
 
-## Windows Server Projects (Windows Server 2016)
+## Windows Server Projects (Windows Server 2016) ➡️ [Browse all my Windows projects](./Windows-projects)
 
 ![Windows Server](https://img.shields.io/badge/Windows-Server%202016-0078D4?logo=windows&logoColor=white)
 
 Windows projects focus on AD services, server roles, group policy, security, and automation.
 
 - 
-
-➡️ [Browse all my Windows projects](./Windows-projects)
 
 ## Skills
 
